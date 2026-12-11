@@ -1,0 +1,6 @@
+.env
+.zeus-env
+memory/*.tmp
+telegram-images/
+.playwright-mcp/
+*.log

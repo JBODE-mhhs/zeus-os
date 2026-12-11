@@ -1,0 +1,20 @@
+{
+  "name": "{{agent_name}}",
+  "interface": {
+    "displayName": "{{agent_name}}"
+  },
+  "plugins": [
+    {
+      "name": "zeus-agent-skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/zeus-agent-skills"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

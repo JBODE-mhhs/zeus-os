@@ -1,0 +1,7 @@
+local/
+.env
+.zeus-env
+memory/
+!plugins/zeus-agent-skills/skills/memory/
+*.log
+.cache/
